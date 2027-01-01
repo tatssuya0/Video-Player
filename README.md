@@ -4,7 +4,7 @@ Aplikasi desktop (Windows 10/11 64-bit) untuk memutar file video, link video ata
 
 ## Fitur
 - Tampilan ala bioskop (banner, menu ikon, kartu miring), mode gelap/terang.
-- Baris "Terakhir ditonton", bisa lanjut dari posisi terakhir.
+- Baris "Terakhir ditonton": file dan link video (lanjut dari posisi terakhir), plus halaman YouTube, Kick, Vidio, dan "Dari Link".
 - Pemutar sendiri: kecepatan, picture-in-picture, layar penuh, tombol spasi/panah/F.
 - "Dari Link": sematkan sampai 4 halaman, pindah tanpa memuat ulang. Sematan tetap ada setelah aplikasi ditutup.
 
